@@ -1,7 +1,6 @@
-
 Đối với khách hang chưa mua sim 3g lần nào cần lưu ý các đặc điểm sau trước khi quyết định là nên mua sim 3g loại nào và sử dụng ra sao.
 
-Những lưu ý khi chọn mua [http://www.sim3gvina.com/](sim 3g vinaphone) cho Ipad, máy tính bảng
+Những lưu ý khi chọn mua  [sim 3g giá rẻ](http://sim3gchoipad.com/sim-3g-gia-re) cho Ipad, máy tính bảng
 1. Nên chọn loại sim 3g có sóng mạnh nơi bạn sử dụng
 
 Sau một thời gian sử dụng điện thoại , ipad... bạn nhận thấy được khu vưc mình sử dụng sóng của sim 3g nào chạy mạnh và ổn định thì hãy mua sim 3g của nhà mạng đó. Hãy tham khảo các loại sim 3g đó trên web http://sim3gchoipad.com  của chúng tôi để lựa chọn được sim 3g phù hợp nhất, khuyến mãi nhiều nhất.
