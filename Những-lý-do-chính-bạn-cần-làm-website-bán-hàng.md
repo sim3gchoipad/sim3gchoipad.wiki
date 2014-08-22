@@ -14,7 +14,7 @@ Khách hàng luôn tìm hiểu sản phẩm trước khi đưa ra quyết địn
 
 Những lý do chính bạn cần làm website bán hàng
 
-4. [Thiết kế website bán hàng](http://adwordsvietnam.com/thiet-ke-web.html)Thiết kế website bán hàng là phương tiện truyền tin nhanh nhất
+4. [Thiết kế website bán hàng](http://adwordsvietnam.com/thiet-ke-web.html) là phương tiện truyền tin nhanh nhất
 
 Với mạng truyền thông Internet, bạn hoàn toàn có thể tự thay đổi các tin tức mới cho Website của mình trong vòng vài giây đồng hồ, các thông tin đó sẽ được cập nhật và sẽ chuyển tới những người đang cần mà không phải qua bất kỳ một người đưa tin nào.
 
@@ -22,4 +22,4 @@ Với mạng truyền thông Internet, bạn hoàn toàn có thể tự thay đ�
 
 Ở Việt nam, mạng truyên thông Internet đã dần là một cách thức bán hàng online không thể bỏ qua. Nó tiếp xúc với tât cả mọi người, mọi lứa tuổi, mọi tang lớp thông qua mạng internet khách hàng tìm kiếm sản phẩm của bạn và như vậy bạn đã có cơ hội bán được hàng.
 
-Bạn đang [cần thiết kế website](http://adwordsvietnam.com/thiet-ke-web.html)cần thiết kế website gấp hãy lien hệ với chúng tôi để được tư vấn và hỗ trợ thiết kế website hiêu quả nhất. Chúc bạn thành công!
+Bạn đang [cần thiết kế website](http://adwordsvietnam.com/thiet-ke-web.html) gấp hãy lien hệ với chúng tôi để được tư vấn và hỗ trợ thiết kế website hiêu quả nhất. Chúc bạn thành công!
