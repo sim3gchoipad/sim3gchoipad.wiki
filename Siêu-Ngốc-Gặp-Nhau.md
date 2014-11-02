@@ -1,0 +1,9 @@
+Bộ phim hài nổi tiếng một thời của Hollywood “Dumb and Dumber”- Với 2 diễn viên quen thuộc Jim Carrey và Jeff Daniels. Cả Jim Carrey và Jeff Daniels trông thật “khó đỡ” trong tạo hình 2 anh chàng đại ngốc.
+
+“Dumb and Dumber” được ghi vào danh sách 15 [xem phim online](http://xemphimonlines.net/) hài hay nhất mọi thời đại do các độc giả của Total Film, một tạp chí điện ảnh bán chạy nhất ở Anh, bình chọn. Đây cũng chính là bước đệm đã đưa tài tử Jim Carrey lên bậc hàng ngũ những siêu sao của Hollywood.
+
+Nội dung [phim Siêu Ngốc Gặp Nhau](http://xemphimonlines.net/) – Dumb and Dumber To: Phải đến những 20 năm, chàng  Jim Carrey và  chàng Jeff Daniels mới có cơ hội tái ngộ cùng nhau trong phần hai này mang tên “Dumb And Dumber To”.  Dẫu 20 năm có trôi qua thì hình ảnh hài hước của hai chàng trai khờ khạo nhưng đáng yêu vẫn không hề thay đổi. Ngay cả sự ngốc nghếch của họ cũng vậy.
+
+[Xem phim online nhanh](http://xemphimonlines.net/)  xoay quanh hai gã tốt bụng nhưng cực kỳ ngốc nghếch Lloyd Christmas và Harry Dunne cùng chung sống trong một căn hộ tại thành phố Providence thuộc bang Rhode Island, Mỹ. Một ngốc và một đại ngốc…Họ đã cùng nhau giải quyết các rắc rối xảy ra xung quanh cuộc sống của họ. Ở phần hai đưa bộ đôi đi đến một cuộc phiêu lưu mới, Lloyd và Harry cùng nhau thực hiện một cuộc hành trình để tìm đứa con ngoài dã thú của Harry, nhằm nối lại tình xưa mà thực tế là tìm người để  ghép thận cho anh chàng này. Nhưng trước đó, chính bản thân anh chàng lại không hề biết rằng mình có một đứa con. Bên cạnh đó, [xem phim hd online](http://xemphimonlines.net/) có sự xuất hiện của anh em nhà Farrelly đằng sau ống kính, đảm bảo cho phần hai bám sát và tiếp nối theo tinh thần của bộ phim đầu.
+
+“Dumb and Dumber” hứa hẹn sẽ mang đến cho khán giả những tràng cười nghiêng ngả.
