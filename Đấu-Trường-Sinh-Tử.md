@@ -2,7 +2,7 @@ Tâm điểm [xem phim online](http://xemphimonlines.net/) tháng 11, có lẽ s
 
 Với sức phần trước và những tiết lộ của nhà làm phim, The Hunger Games: Mockingjay kì vọng sẽ đạt doanh thu tưng bừng tại các rạp chiếu. Phim dự kiến ra mắt ngày 21/11/2014
 
-Nhà sản phim ăn khách [Đấu Trường Sinh Tử: Húng Nhại](http://xemphimonlines.net/) vừa poster của phần 3 “Mockingjay – part 1”. Trên tấm poster có sự xuất hiện của Katniss Lawrence) hay bất kỳ diễn viên nào khác mà chỉ có hình ảnh chim bốc cháy nổi bật ở trung tâm tấm ảnh.
+Nhà sản phim ăn khách [Đấu Trường Sinh Tử: Húng Nhại](http://xemphimonlines.net/dau-truong-sinh-tu-hung-nhai/) vừa poster của phần 3 “Mockingjay – part 1”. Trên tấm poster có sự xuất hiện của Katniss Lawrence) hay bất kỳ diễn viên nào khác mà chỉ có hình ảnh chim bốc cháy nổi bật ở trung tâm tấm ảnh.
 
 Hình ảnh nhại bốc cháy là biểu tượng quen suốt từ phần đầu tiên của bộ nhà thiết kế đã khéo léo thay đổi tư thế để tạo sự và làm nổi bật hình ảnh mạnh chim bốc cháy đang vươn cao đôi cánh.
 
