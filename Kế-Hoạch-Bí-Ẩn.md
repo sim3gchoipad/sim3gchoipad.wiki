@@ -1,4 +1,4 @@
-Chung Tử Đơn vốn quen thuộc với khán giả trong các bộ phim võ thuật cổ trang, và giờ đây [phim Kế Hoạch Bí Ẩn](http://xemphimonlines.net/) Chung Tử Đơn trong vai 1 cảnh sát hình sự giỏi võ đa mưu và điêu luyện với các chiêu võ thuật truyền thống của Trung Hoa vô cùng mềm mại và tràn đầy uy lực.
+Chung Tử Đơn vốn quen thuộc với khán giả trong các bộ phim võ thuật cổ trang, và giờ đây [phim Kế Hoạch Bí Ẩn](http://xemphimonlines.net/ke-hoach-bi-an/) Chung Tử Đơn trong vai 1 cảnh sát hình sự giỏi võ đa mưu và điêu luyện với các chiêu võ thuật truyền thống của Trung Hoa vô cùng mềm mại và tràn đầy uy lực.
 
 Trước đó, Chân Tử Đan từng hợp tác với đạo diễn họ Trần qua tác phẩm phim ăn khách Bodyguards and Assassins (Thập nguyệt vi thành) vào hồi cuối năm 2009. Và ngay trong tháng 4, khán giả đã được gặp gỡ cả Chân Tử Đan lẫn Vương Bảo Cường trong một bộ phim võ thuật hay khác là Iceman (Băng Phong Hiệp).
 
