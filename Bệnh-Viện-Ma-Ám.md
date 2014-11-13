@@ -1,6 +1,6 @@
 Nội dung phim Bệnh Viện Ma Ám – Stonehearst Asylum:
 
-[Phim Bệnh Viện Ma Ám](http://xemphimonlines.net/) – Stonehearst Asylum “  thuộc thể loại phim kinh dị,  tâm lý và kịch tính , do đạo diễn Brad Anderson phụ trách hợp tác sản xuất với sự tham gia của các diễn viên: Kate Beckinsale, Jim Sturgess, Michael Caine, Ben Kingsley, David Thewlis, Brendan Gleeson,…
+[Phim Bệnh Viện Ma Ám](http://xemphimonlines.net/benh-vien-ma-am/) – Stonehearst Asylum “  thuộc thể loại phim kinh dị,  tâm lý và kịch tính , do đạo diễn Brad Anderson phụ trách hợp tác sản xuất với sự tham gia của các diễn viên: Kate Beckinsale, Jim Sturgess, Michael Caine, Ben Kingsley, David Thewlis, Brendan Gleeson,…
 
 [Xem phim online](http://xemphimonlines.net/), phim được chuyển thể dựa trên một câu chuyện có thật của Edgar Allen Poe- The System of Doctor Tarr and Professor Fether và do Joseph Gangemi làm đạo diễn, với nội dung kể về cuộc sống của một vị bác sĩ giỏi mới vào làm việc trong 1 bệnh viện tâm thần.
 
