@@ -1,5 +1,5 @@
 Seo là gì? Lợi ích của seo trong thiết kế website bán hàng
-Bạn đang hoàn thiện việc [thiết kế website bán hàng](http://www.adwordsvietnam.com/dich-vu-seo.html), và bạn muốn quảng bá các sản phẩm dịch vụ trong website bán hàng của mình với các khách hàng, để làm được điều này bạn cần phải hiểu ngôn ngữ SEO là gì? Và tác dụng của nó như thế nào.
+Bạn đang hoàn thiện việc [thiết kế website bán hàng](http://www.adwordsvietnam.com/thiet-ke-web.html), và bạn muốn quảng bá các sản phẩm dịch vụ trong website bán hàng của mình với các khách hàng, để làm được điều này bạn cần phải hiểu ngôn ngữ SEO là gì? Và tác dụng của nó như thế nào.
 
 Sau đây tôi xin giới thiệu những nét cơ bản để bạn có thể hiểu được thuật ngữ trên tốt nhất
 
@@ -21,4 +21,4 @@ Lợi ích của SEO ?
 
 - Việc SEO cũng sẽ giúp bạn quảng bá thương hiệu của công ty cũng như đưa các sản phẩm, dịch vụ của bạn trở lên gần gũi hơn và phổ biến hơn với khách hàng
 
-Bạn đang [cần thiết kế website](http://www.adwordsvietnam.com/dich-vu-seo.html) bán hàng chuyên nghiêp giá rẻ hay liên hệ với chúng tôi adwordsvietnam.com đơn vị chuyên cung cấp dịch vụ [thiết kế website chuẩn seo](http://www.adwordsvietnam.com/dich-vu-seo.html) tốt nhất.
+Bạn đang [cần thiết kế website](http://www.adwordsvietnam.com/thiet-ke-web.html) bán hàng chuyên nghiêp giá rẻ hay liên hệ với chúng tôi adwordsvietnam.com đơn vị chuyên cung cấp dịch vụ [thiết kế website chuẩn seo](http://www.adwordsvietnam.com/thiet-ke-web.html) tốt nhất.
