@@ -4,7 +4,7 @@ Sau khi phát hành vụ Lễ hội New York Comic-Con, Animation tiếp tục c
 
 Genesis tỏ về nhân vật đáng yêu của cô: “Đây là hảo bởi vì Honey Lemon giống tôi. tham gia một nhóm chế tạo robot ở học nên tôi cảm thấy như nhân vật viết riêng cho bản thân”. Cô cho biết, là một thợ hàn và chế tạo ra robot tên BattleBots.
 
-Đoạn trailer tập trung khá nhiều vào Yokai mạnh của nhóm [Biệt đội anh hùng Big Hero 6](http://xemphimonlines.net/). Hắn điều binh lính của mình bằng máy tín hiệu sóng não. Thành phố tươi đẹp, hòa bình bị Yokai tàn phá tiếc, khiến Hiro đứng ngồi không yên.
+Đoạn trailer tập trung khá nhiều vào Yokai mạnh của nhóm [Biệt đội anh hùng Big Hero 6](http://xemphimonlines.net/biet-doi-anh-hung/). Hắn điều binh lính của mình bằng máy tín hiệu sóng não. Thành phố tươi đẹp, hòa bình bị Yokai tàn phá tiếc, khiến Hiro đứng ngồi không yên.
 
 Scott tiếng cho Baymax thổ lộ: “Thật kỳ lạ là tôi được vào căn phòng này (Walt Disney) trong 10 năm qua và bây giờ đã được toại là một fan của những thứ như thế này từ rất thích thú khi được ở những diễn viên và các nhà làm phim tuyệt vời”.
 
