@@ -1,4 +1,4 @@
-Sự vui tươi, hài hước trong [xem phim Chàng trai năm ấy](http://xemphimonlines.net/ ) ngay lập tức khiến nhiều khán sự giả tò mò về câu chuyện của chàng ca sĩ Đình Phong sẽ như thế nào.
+Sự vui tươi, hài hước trong [xem phim Chàng trai năm ấy](http://xemphimonlines.net/chang-trai-nam-ay/ ) ngay lập tức khiến nhiều khán sự giả tò mò về câu chuyện của chàng ca sĩ Đình Phong sẽ như thế nào.
 
 Mặc dù bộ đôi này phục được số lượng lớn nhưng vẫn tồn tại một sự đến từ số ít người liệu đạo diễn Quang Huy có giữ được tiếng cười sảng khoái và ý tượng trong Chàng trai năm ấy hay không? Hay đây một sản phẩm mì ăn liền lượng?
 
