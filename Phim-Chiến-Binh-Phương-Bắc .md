@@ -1,0 +1,7 @@
+[Phim Chiến Binh Phương Bắc](http://xemphimonlines.net/chien-binh-phuong-bac/) (Northmen: A Viking Saga) là bộ phim thuộc thể loại hành động chiến tranh do Thụy Sĩ và Đức cùng  hợp tác sản xuất với sự tham gia của các diễn viên nổi tiếng: Tom Hopper, Ryan Kwanten, Ken Duken và Johan Hegg (ca sĩ của ban nhạc death metal “Amon Amarth”).
+
+[Xem phim online](http://xemphimonlines.net/) Chiến Binh Phương Bắc (Northmen: A Viking Saga) nói về cuộc hành trình trở về nhà sau nhiều năm khám phá thế giới bên ngoài đầy hiểm nguy kỳ lạ và bí ẩn của một nhóm chiến binh Viking.
+
+[Xem Phim hd online](http://xemphimonlines.net/) là Câu chuyện diễn ra, sau khi họp gặp một trận bão ngoài biển làm đắm thuyền và bị lạc vào một hoang đảo xa lạ. Tại nơi đây họ phải đối mặt với quân đội châu Âu do vua Alba lệnh, vì tội xâm nhập lãnh địa và xúc phạm làm Alba rất giận dữ. Hắn gửi sát thủ sau khi giết một nhóm những chiến binh Viking. Xem phim  Chiến Binh Phương Bắc  là cuộc hành trình quay lại với đầy đủ sự thô lỗ của những chiến binh truyền thuyết xuất hiện với hình thái hoang dã và mạnh mẽ.
+
+Xemphimonlines.net [web xem phim online](http://xemphimonlines.net/) nhanh chuẩn hd. Xin Chúc các bạn [xem phim online nhanh](http://xemphimonlines.net/) vui vẻ!
