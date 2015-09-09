@@ -5,7 +5,7 @@ Chuyên mục: Món Ngon
 
 Sau đây là [cách nấu lẩu gà lá giang](http://suckhoevadoisongviet.com/mon-ngon/142-cach-nau-lau-ga-la-giang-ngon-nhat-nhu-an-o-nha-hang.html) ngon và đơn giản, giúp cả nà ngon miệng cho vào những ngày tiết mát trời nha.
 
-Xem Video:  [Cách nấu lẩu gà](http://suckhoevadoisongviet.com/mon-ngon/142-cach-nau-lau-ga-la-giang-ngon-nhat-nhu-an-o-nha-hang.html)
+Xem Video:  [Cách nấu lẩu gà](https://www.youtube.com/watch?v=_39yL3_N3RQ)
 
 Nguyên liệu nấu lẩu gà lá giang:
 
