@@ -3,7 +3,7 @@ Chuyên Mục: Món Ngon
  Cách làm bánh trung thu nướng 
 
 Tết trung thu là ngày tết  đặc biệt trong năm, thông thường bạn chỉ cần ra tiệm mua nững chiếc bánh để làm quà cho gia đình, bạn bè một cách nhanh chóng. Nhưng nếu bạn có thể tự tay làm ra chúng rồi biếu thì có lẽ món quà này sẽ còn ý nghĩa và thú vị hơn nhiều đó. Bạn có thể tạo ra hương vị đặc biệt từ chính tay mình làm ra mà ngon không kém ngoài hàng nha. Sau đây sẽ là [cách làm bánh trung thu nướng](http://suckhoevadoisongviet.com/mon-ngon/141-cach-lam-banh-trung-thu-nuong-nhan-dau-xanh-ngon-nhu-cua-hang.html) nhân đậu xanh đơn giản giúp bạn:
-Video: [cách làm bánh trung thu](http://suckhoevadoisongviet.com/mon-ngon/141-cach-lam-banh-trung-thu-nuong-nhan-dau-xanh-ngon-nhu-cua-hang.html)
+Video: [cách làm bánh trung thu](https://www.youtube.com/watch?v=EDViz4wB8-c)
 
 Nguyên liệu làm bánh trung thu nướng nhân đậu xanh (cho 4 chiếc):
 -          150gram bột mì,
