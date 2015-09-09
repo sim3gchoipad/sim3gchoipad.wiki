@@ -5,7 +5,7 @@ Chuyên Mục: Món Ngon
 
 Món [Chè đậu xanh đánh nước cốt dừa](http://suckhoevadoisongviet.com/mon-ngon/144-cach-nau-che-dau-xanh-danh-nuoc-cot-dua-ngon-ngay-tai-nha.html) là một món ăn vặt dân dã và phổ biến nhưng hương vị lại rất thanh tao, đậm đà. Món chè không chỉ là món tráng miệng ngon hấp dẫn mà đậu xanh còn có tác dụng tốt giúp giải nhiệt hiệu quả, có lợi cho sức khỏe vào những ngày hè oi bức.
 
-Xem Video: [Cách nấu chè đậu xanh](http://suckhoevadoisongviet.com/mon-ngon/144-cach-nau-che-dau-xanh-danh-nuoc-cot-dua-ngon-ngay-tai-nha.html)
+Xem Video: [Cách nấu chè đậu xanh](https://www.youtube.com/watch?v=z8-XkKJPOQc)
 
 Nguyên liệu làm món chè đậu xanh đánh nước cốt dừa:
 -  300 gam đậu xanh đã bỏ vỏ,
