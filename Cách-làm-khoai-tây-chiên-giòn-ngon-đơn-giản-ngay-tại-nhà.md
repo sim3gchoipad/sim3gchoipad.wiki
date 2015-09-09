@@ -42,4 +42,5 @@ Yêu cầu món khoai tây chiên
 -Khoai tây chiên phải vàng đều, có độ giòn ngon. Khi ăn miếng khoai tây có vị bùi ngọt của khoai, mà không thấm dầu.
 
 -Còn nếu bạn làm khoai tây chiên bơ thì yêu cầu món không được quá ngọt, có vị béo và mùi thơm đặc trưng, bơ phủ đều bao quanh miếng khoai tây.
+
 Với [cách làm món khoai tây chiên](http://suckhoevadoisongviet.com/mon-ngon/143-cach-lam-khoai-tay-chien-gion-ngon-don-gian-ngay-tai-nha.html) trên thật đơn giản và dẽ làm sẽ mang lại cho cả nhà bạn một món ăn hấp dẫn không chán nhé. Chúc bạn thành công!
