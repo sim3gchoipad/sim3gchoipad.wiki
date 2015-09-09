@@ -5,7 +5,7 @@ Chuyê Mục: Món Ngon
 
  Nhưng giờ đây, bạn có thể thưởng thức món thịt đông vào bất cứ lúc nào trong năm mà không mất vị chút nào nha. Chỉ với vài bước thật đơn giản là chúng ta có [cách nấu thịt đông](http://suckhoevadoisongviet.com/mon-ngon/140-cach-nau-thit-dong-ngon-nhat-cho-ngay-tet-them-dam-da.html) ngon và nhanh nhất giành cho cả gia đình.
 
-Video: [Cách nấu thịt đông](http://suckhoevadoisongviet.com/mon-ngon/140-cach-nau-thit-dong-ngon-nhat-cho-ngay-tet-them-dam-da.html)
+Video: [Cách nấu thịt đông](https://www.youtube.com/watch?v=fdp9ahsabmE)
 
 Nguyên liệu nấu món thịt đông
 
