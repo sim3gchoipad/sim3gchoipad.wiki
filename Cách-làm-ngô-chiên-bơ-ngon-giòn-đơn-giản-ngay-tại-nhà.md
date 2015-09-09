@@ -3,7 +3,7 @@ Ngô chiên  là món ăn dân giã, khoái khẩu không chỉ với trẻ em m
 
 Chuyên Mục: Món Ngon
 
-Xem Video: [cách làm ngô chiên](http://suckhoevadoisongviet.com/mon-ngon/146-cach-lam-ngo-chien-bo-ngon-gion-don-gian-ngay-tai-nha.html)
+Xem Video: [cách làm ngô chiên](https://www.youtube.com/watch?v=uaO04h6Z_8U)
 
 Nguyên liệu để làm món ngô chiên gồm có
 – 3 bắp ngô ngọt (có thể dùng ngô đã đóng gói đông lạnh),
