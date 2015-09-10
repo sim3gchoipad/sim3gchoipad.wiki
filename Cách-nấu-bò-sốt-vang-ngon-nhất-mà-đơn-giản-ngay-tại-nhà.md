@@ -1,5 +1,5 @@
 Cách nấu bò sốt vang ngon 
-Bò sốt vang là một món ăn ngon hấp dẫn và quen thuộc với mọi người. Bên cạnh nguyên liệu chính là thịt bò được hầm chín mềm, cùng với đó là  hương thơm đặc biệt “kêu gọi dạ dày” từ nhiều gia vị như tỏi, tiêu và nhất là rượu vang sẽ khiến bạn và cả nhà không thể chống lại “cơn thèm”. Cùng xem [Cách nấu bò sốt vang](http://suckhoevadoisongviet.com/mon-ngon/149-cach-nau-bo-sot-vang-ngon-nhat-ma-don-gian-ngay-tai-nha.html) ngon nào!
+Bò sốt vang là một món ăn ngon hấp dẫn và quen thuộc với mọi người. Bên cạnh nguyên liệu chính là thịt bò được hầm chín mềm, cùng với đó là  hương thơm đặc biệt “kêu gọi dạ dày” từ nhiều gia vị như tỏi, tiêu và nhất là rượu vang sẽ khiến bạn và cả nhà không thể chống lại “cơn thèm”. Cùng xem [Cách nấu bò sốt vang ngon](http://suckhoevadoisongviet.com/mon-ngon/149-cach-nau-bo-sot-vang-ngon-nhat-ma-don-gian-ngay-tai-nha.html) nào!
 
 Chuyên Mục: [Món Ngon Cuối Tuần](http://suckhoevadoisongviet.com/mon-ngon/149-cach-nau-bo-sot-vang-ngon-nhat-ma-don-gian-ngay-tai-nha.html)
 
@@ -42,4 +42,4 @@ Khi thịt bò gần được chúng ta pha bột năng với ít nước rồi 
 
 Giờ thì món bò sốt vang đã xong. Khi ăn, chỉ cần rắc thêm một chút tiêu cho thơm và thêm lá rau mùi vào. Món này thường dùng với cơm hoặc bánh mỳ, thậm chí là với phở – bún đều hấp dẫn nha.
 
-Chúc bạn và gia đình có [món bò sốt vang](http://suckhoevadoisongviet.com/mon-ngon/149-cach-nau-bo-sot-vang-ngon-nhat-ma-don-gian-ngay-tai-nha.html) ngon đúng vị!
+Chúc bạn và gia đình có [món bò sốt vang ngon](http://suckhoevadoisongviet.com/mon-ngon/149-cach-nau-bo-sot-vang-ngon-nhat-ma-don-gian-ngay-tai-nha.html) đúng vị!
