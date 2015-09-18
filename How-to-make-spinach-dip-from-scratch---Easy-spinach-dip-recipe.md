@@ -1,0 +1,1 @@
+Learn how to make spinach dip, and you'll always have a simple yet pleasing party dish on hand. Spinach dip is all about, well, the spinach. Wath video [How to make spinach dip](https://www.youtube.com/watch?v=1YSGL-vFenE) from scratch - Easy spinach dip recipe
