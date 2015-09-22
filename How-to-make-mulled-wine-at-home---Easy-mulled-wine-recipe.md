@@ -1,0 +1,1 @@
+This mulled wine recipe couldn't be easier to do. Don't bother with expensive wine - a cheap red will work beautifully and no one will ever know the difference! Watch video [How to make mulled wine](https://www.youtube.com/watch?v=nbKxvgOlXKA) at home - Easy mulled wine recipe
