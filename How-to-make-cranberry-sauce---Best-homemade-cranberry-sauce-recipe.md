@@ -1,0 +1,2 @@
+Cranberry sauce is so easy to make, you'll never want to use the canned stuff again. This tutorial shows you how to make your own fresh cranberry sauce... Watch video [how to make cranberry sauce](https://www.youtube.com/watch?v=cqRBKNDXFnc) - Best homemade cranberry sauce recipe
+https://www.youtube.com/watch?v=cqRBKNDXFnc
