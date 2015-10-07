@@ -1,0 +1,2 @@
+Pumpkin soup is one of taste.com.au's most popular recipes. It's especially delicious to warm up the chilly winter nights. Here's how to make this hearty and tasty ...With watch video [how to make pumpkin soup](https://www.youtube.com/watch?v=enLxIWozHqs) from scratch - Easy pumpkin soup recipe
+https://www.youtube.com/watch?v=enLxIWozHqs
