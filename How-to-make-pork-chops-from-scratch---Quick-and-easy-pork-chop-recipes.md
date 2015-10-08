@@ -1,0 +1,2 @@
+These pork chops are so easy and very tender. Its based on a recipe in the Mama Dips Kitchen cookbook. Be sure to follow the important steps of letting the pork chops ...With video [How to make pork chops](https://www.youtube.com/watch?v=f0p3IrPBYzw) from scratch - Quick and easy pork chop recipes
+https://www.youtube.com/watch?v=f0p3IrPBYzw
