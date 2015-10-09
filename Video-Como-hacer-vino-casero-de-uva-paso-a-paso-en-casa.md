@@ -1,0 +1,2 @@
+Hacer vino casero no es tan complicado como parece. Puedes usar uvas que compras de la tienda o en viñedos con uvas de varias ...Video [Como hacer vino casero](https://www.youtube.com/watch?v=C8tpNe8F7BA) de uva paso a paso en casa
+https://www.youtube.com/watch?v=C8tpNe8F7BA
