@@ -1,0 +1,2 @@
+Aprende a hacer pulseras con hilo encerado de un modo muy sencillo. Podrás hacer estas manualidades para regalar a tus amigas ¡verás que fáciles y chulas ...Video [como hacer pulseras de hilo](https://www.youtube.com/watch?v=qL58JGIEMr4) encerado paso a paso faciles
+https://www.youtube.com/watch?v=qL58JGIEMr4
