@@ -1,0 +1,2 @@
+Easy chicken and dumplings is a great weeknight dinner. Deli-roasted chicken, cream of chicken soup, and canned biscuits make a quick and tasty version of chicken and dumplings... With Video [how to make chicken and dumplings](https://www.youtube.com/watch?v=MnMLcdln2tw) from scratch - Easy homemade recipes
+https://www.youtube.com/watch?v=MnMLcdln2tw
