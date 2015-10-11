@@ -1,0 +1,2 @@
+Discover delicious and easy to prepare recipes for scalloped potatoes from the expert chefs at Food Network... With watch Video [ how to make scalloped potatoes](https://www.youtube.com/watch?v=pQGGdkgtue0) from scratch - Easy homemade recipes
+https://www.youtube.com/watch?v=pQGGdkgtue0
