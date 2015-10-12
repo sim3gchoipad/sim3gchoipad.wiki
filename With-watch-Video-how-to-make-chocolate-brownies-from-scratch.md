@@ -1,0 +1,2 @@
+These brownies are so simple to make, they are a classic fudgy brownie. Gorgeous texture. It is ideal for the kids, or a bit of chocolate love...With watch Video [how to make chocolate brownies](https://www.youtube.com/watch?v=Fsti7C46_UA) from scratch - Easy homemade recipe
+https://www.youtube.com/watch?v=Fsti7C46_UA
