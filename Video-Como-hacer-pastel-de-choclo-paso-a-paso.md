@@ -1,0 +1,2 @@
+Aprende a preparar pastel de choclo chileno con esta rica y fácil receta. ... Receta de Pan amasado chileno Esta receta para hacer pan fácil es ideal para ...Video [Como hacer pastel de choclo paso a paso](https://www.youtube.com/watch?v=ssntVLKcfmc) - Receta pastel de choclo facil
+https://www.youtube.com/watch?v=ssntVLKcfmc
