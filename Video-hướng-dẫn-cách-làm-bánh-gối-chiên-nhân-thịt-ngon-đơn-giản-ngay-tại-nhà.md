@@ -1,0 +1,2 @@
+Sẽ thật tuyệt nếu bạn biết cách làm bánh gối và tự làm tại nhà cho cả gia đình thưởng thức, Chiếc bánh ngon được chiên nóng hổi và vàng rộm, sự kết hợp của các gia vị khác thật tuyệt phải không nào. Cùng xem Video hướng dẫn [cách làm bánh gối](https://www.youtube.com/watch?v=Z7NWFCxbN9o) chiên nhân thịt ngon đơn giản ngay tại nhà
+https://www.youtube.com/watch?v=Z7NWFCxbN9o
