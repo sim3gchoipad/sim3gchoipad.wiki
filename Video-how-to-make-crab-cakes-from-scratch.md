@@ -1,0 +1,2 @@
+These chunky crab cakes with fresh herbs, mustard, lemon and mayo are coated with seasoned panko bread crumbs, and baked until golden brown. In this video, Chef John reveals the secret to a delicious crab cake—hardly any filler and big chunks o' good fresh crab...With watch Video [how to make crab cakes](https://www.youtube.com/watch?v=Hkq-hCIgLME) from scratch - Easy crab cake recipe
+https://www.youtube.com/watch?v=Hkq-hCIgLME
