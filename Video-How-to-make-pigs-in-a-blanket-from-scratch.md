@@ -1,0 +1,2 @@
+The easiest two ingredient pigs in a blanket you will ever make – perfect for game day or as an after-school snack! Classic Pigs in a Blanket ...We know what you're thinking. How is it even possible to perfect a pig in a blanket? When you think of the popular mini appetizer, you probably ...With watch Video [How to make pigs in a blanket](https://www.youtube.com/watch?v=-5UgDE8yN4E) from scratch - Easy homemade recipe
+https://www.youtube.com/watch?v=-5UgDE8yN4E
