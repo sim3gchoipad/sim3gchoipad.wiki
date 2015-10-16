@@ -1,0 +1,2 @@
+Video [How to make chicken curry](https://www.youtube.com/watch?v=dCo_g3ysMCs) from scratch - Easy chicken curry recipe.Discover delicious and easy to prepare chicken curry recipes from the expert chefs at Food Network...Add the garlic and curry powder or paste and cook, stirring, for 1 minute. Add the stock, tomato purée, sugar and seasoning. Mix well and add the chicken. Bring to the boil, then reduce the heat, cover and simmer for 45 minutes or until tender, turning the chicken pieces halfway through cooking.
+https://www.youtube.com/watch?v=dCo_g3ysMCs
