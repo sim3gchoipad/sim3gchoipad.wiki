@@ -1,0 +1,2 @@
+Hôm nay mình xin giới thiệu cho các bạn cách làm Cách làm khoai lang chiên bột giòn ngon theo phong cách mới đảm bảo sẽ rất ngon và mọi thành viên gia đình bạn đều rất thích thú. Cùng xem video hướng dẫn [Cách làm khoai lang chiên](https://www.youtube.com/watch?v=phjAiTD_CFs) bột giòn ngon đơn giản ngay tại nhà nào!!!
+https://www.youtube.com/watch?v=phjAiTD_CFsCách làm khoai lang chiên bột giòn ngon đơn giản ngay tại nhà
