@@ -1,0 +1,3 @@
+Trong những bữa ăn sum họp gia đình, bạn bè thì món bò nhúng giấm là một lựa chọn không thể tuyệt vời hơn của các bà nội trợ. Món bò nhúng giấm là sự hòa quyện của thịt bò và các gia vị lẩu tạo nên một món vô cùng ngon và lạ miệng.
+Cùng xem video hướng dẫn [Cách làm bò nhúng dấm](https://www.youtube.com/watch?v=tAEPs-e09lw) ngon đơn giản như ăn ở nhà hàng nào!!!
+https://www.youtube.com/watch?v=tAEPs-e09lw
