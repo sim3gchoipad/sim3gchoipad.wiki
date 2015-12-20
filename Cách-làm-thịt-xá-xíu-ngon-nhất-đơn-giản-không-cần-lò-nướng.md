@@ -1,0 +1,2 @@
+Món thịt xá xíu có một hương vị thơm ngon độc đáo với màu sắc vô cùng bắt mắt, cùng xem video giới thiệu [Cách làm thịt xá xíu](https://www.youtube.com/watch?v=5rLlrkJwyEc) ngon nhất đơn giản không cần lò nướng có thể thực hiện ngay tại nhà mà vẫn hấp dẫn thơm ngon đậm đà thấm vị như ngoài tiệm.
+https://www.youtube.com/watch?v=5rLlrkJwyEc
