@@ -3,7 +3,7 @@ Trên thị trường Việt Nam hiện nay có khá nhiều các đơn vị cun
 ## Cầu Nâng Rửa Xe Ô Tô 1 Trụ Nào Tốt Nhất Hiện Nay ?
 ![](http://2.bp.blogspot.com/-sHkjh9akm8E/Vkw14sRezRI/AAAAAAAAAec/mVe3J-EU0us/s1600/Hinh-anh-lap-dat.jpg)
 
-Trong các loại cầu nâng 1 trụ rửa xe ô tô được bán ra trên thị trường Việt Nam hiện nay thì cầu nâng một trụ của Việt Nam được bán và lắp đặt nhiều nhất. Có rất nhiều lý do để dẫn đến những kết quả này, nhưng trên hết đó là sự khẳng định của các sản phẩm trong nước nói chung và ngành thiết bị rửa xe ô tô nói riêng. Đất nước Việt Nam đã trải qua 2 cuộc chiến tranh khốc liệt và vì vậy so với thế giới nền khoa học kỹ thuật của nước ta vẫn đi chậm hơn họ, nhưng bây giờ chúng ta có thể tự hào để nói rằng chúng ta không còn đi sau quá nhiều.
+Trong các loại [cầu nâng 1 trụ rửa xe ô tô](http://www.caunangoto.org/2014/10/3-dieu-can-biet-khi-mua-cau-nang-1-tru-rua-xe-o-to.html) được bán ra trên thị trường Việt Nam hiện nay thì cầu nâng một trụ của Việt Nam được bán và lắp đặt nhiều nhất. Có rất nhiều lý do để dẫn đến những kết quả này, nhưng trên hết đó là sự khẳng định của các sản phẩm trong nước nói chung và ngành thiết bị rửa xe ô tô nói riêng. Đất nước Việt Nam đã trải qua 2 cuộc chiến tranh khốc liệt và vì vậy so với thế giới nền khoa học kỹ thuật của nước ta vẫn đi chậm hơn họ, nhưng bây giờ chúng ta có thể tự hào để nói rằng chúng ta không còn đi sau quá nhiều.
 
 Từ từ đầu năm 2000 đến nay đã có hơn 10 nghìn doanh nghiệp sử dụng ben nâng rửa xe ô tô được sản xuất trong nước, đó hầu hết là những trung tâm chăm sóc xe và rửa xe, ngoài ra còn có những công ty thương mại trong nước và ngoài nước. Tiêu biểu có thể kể ra như: Trung tâm chăm sóc xe lớn nhất khu vực Tân Bình - Vũ An nằm trên đường Hồng Lạc, Trung tâm chăm sóc xe của anh Hải - Công ty Vinalines bên Quận 2, Quán cà phê và rửa xe @ có thể nói là lớn nhất khu vực Tây Nguyên của cô Mến....và rất nhiều những cơ sở , cửa hàng rửa xe lớn nhỏ khác trên toàn quốc.
 
@@ -18,11 +18,14 @@ Những con số được thống kê trong thời gian gần đây cũng phản
 Nếu như bạn đang kinh doanh rửa xe rồi mà nhận thấy doanh thu của mình vẫn cứ "ì ạch" không làm sao bứt phá lên được, hãy xem xét lại mô hình trang thiết bị và cách kinh doanh của mình. Như năm vừa qua sau khi cung cấp lắp đặt hệ thốngcầu nâng thủy lực 1 trụ cho Công ty CP Nhiên Liệu Xăng Dầu Sài Gòn, doanh thu đã tăng đột biến. Khi trước đó nhân viên làm rửa xe suốt chỉ chơi và đánh bài vì không có khách.
 
 
-Để xây dựng thương hiệu và khẳng định chất lượng cầu nâng 1 trụ chuyên rửa xe ô tô Việt Nam với khách hàng trong và ngoài nước. Tất cả những sản phẩm cầu nâng một trụ rửa xe do công ty Sơn Tùng Lâm sản xuất ra đều được bảo hàng dài hạn, đổi trả miễn phí trong thời gian bảo hành. Với đội ngũ nhân viên có trách nhiệm và tay nghề cao, khách hàng khi mua cầu nâng 1 trụ sẽ được hướng dẫn tận tình, lắp đặt và vận chuyển tận nơi .
+Để xây dựng thương hiệu và khẳng định chất lượng [cầu nâng 1 trụ chuyên rửa xe ô tô](http://www.caunang.org/) Việt Nam với khách hàng trong và ngoài nước. Tất cả những sản phẩm cầu nâng một trụ rửa xe do công ty Sơn Tùng Lâm sản xuất ra đều được bảo hàng dài hạn, đổi trả miễn phí trong thời gian bảo hành. Với đội ngũ nhân viên có trách nhiệm và tay nghề cao, khách hàng khi mua cầu nâng 1 trụ sẽ được hướng dẫn tận tình, lắp đặt và vận chuyển tận nơi .
 
 **Thông Tin Liên Hệ và Tư Vấn Khách Hàng :**
+
 **Hotline 1: 0915. 877. 096**
+
 **Hotline 2: 0987. 694. 999**
+
 **Cửa Hàng: 141 Nguyễn Văn Công - Phường 3 - Q.Gò Vấp - HCM ( Gần Ngã 5 Trường Chó)**
 **Xưởng Sản Xuất : Võ Hữu Lợi - Xã Lê Minh Xuân - H.Bình Chánh - HCM**
 **Phía Bắc: Phan Trọng Tuệ - Thanh Trì - Hà Nội**
