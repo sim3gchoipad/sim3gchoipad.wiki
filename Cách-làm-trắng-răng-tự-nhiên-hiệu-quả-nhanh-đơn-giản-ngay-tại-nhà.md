@@ -1,0 +1,3 @@
+[Cách làm trắng răng](https://www.youtube.com/watch?v=ovzgwdEZL4M) tự nhiên hiệu quả nhanh đơn giản ngay tại nhà với các nguyên liệu tự nhiên có sẵn ngay trong nhà bếp, bạn hoàn toàn có thể lấy lại được một hàm răng trắng đẹp sáng, đem lại nụ cười quyến rũ, giúp bạn lấy lại tự tin trong giao tiếp
+Cùng xem video hướng dẫn Cách làm trắng răng tự nhiên và xin chúc bạn thành công!!!
+https://www.youtube.com/watch?v=ovzgwdEZL4M
