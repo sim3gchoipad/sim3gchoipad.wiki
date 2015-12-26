@@ -1,0 +1,3 @@
+Bò lúc lắc mới nghe thoáng qua thôi cũng có thế nói rằng đây là  loại một món ăn khá quen thuộc đối với chúng ta phải không các bạn ?
+[Cách làm bò lúc lắc](https://www.youtube.com/watch?v=L9C0QJzhCZI) ngon mềm đơn giản ngay tại nhà, không khó, bạn chỉ cẫn với 1 vài thao tác nhỏ theo hướng dẫn video dưới đây bạn sẽ có ngay một món ngon hấp dẫn và hoàn hảo vị nhất đấy nhé.
+https://www.youtube.com/watch?v=L9C0QJzhCZI
