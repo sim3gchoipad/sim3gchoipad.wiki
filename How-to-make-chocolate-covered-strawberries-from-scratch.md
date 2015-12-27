@@ -1,0 +1,3 @@
+[How to make chocolate covered strawberries from scratch](https://www.youtube.com/watch?v=YVZW1cwZMig) from scratch. Strawberries already taste delicious as they are, but when you add chocolate, they turn into a gourmet treat perfect ...
+Follow these step-by-step instructions, complete with illustrations, to make chocolate-covered strawberries for that special someone.
+https://www.youtube.com/watch?v=YVZW1cwZMig
