@@ -1,0 +1,2 @@
+Cách làm thạch rau câu trái cây dẻo ngon tại nhà là món ăn vừa mát lại vừa bổ rất phù hợp cho những ngày hè nóng bức. Với các bước làm đơn giản bạn sẽ đem lại cho gia đình món ăn ngon và vô cùng đẹp mắt. Hãy cùng xem video hướng dẫn [Cách làm thạch rau câu](https://www.youtube.com/watch?v=wWPr6Ld2o5Uhttps://www.youtube.com/watch?v=wWPr6Ld2o5U) trái cây dẻo ngon tại nhà nhé!!!
+https://www.youtube.com/watch?v=wWPr6Ld2o5U
