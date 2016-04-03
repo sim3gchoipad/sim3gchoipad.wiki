@@ -1,0 +1,2 @@
+Cách làm tôm rim thịt mặn ngọt ngon tại nhà là một món bình dân quen thuộc với mỗi gia đình Việt. Nhưng để có món tôm rim ngon với vị mặn ngọt hài hòa thì chắc chắn các bà nội trợ cần có mẹo chế biến riêng. Hãy cùng xem video hướng dẫn [Cách làm tôm rim thịt](https://www.youtube.com/watch?v=O7g6GRFRXwA) mặn ngọt ngon tại nhà sau nhé!!!
+https://www.youtube.com/watch?v=O7g6GRFRXwA
