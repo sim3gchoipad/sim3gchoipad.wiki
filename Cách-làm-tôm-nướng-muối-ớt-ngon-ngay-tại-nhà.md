@@ -1,0 +1,2 @@
+Cách làm tôm nướng muối ớt ngon ngay tại nhà là món ăn hấp dẫn không thể cưỡng lại được. Với các bước chế biến đơn giản và thực hiện dễ dàng chắc chắn sẽ là món ăn tủ cho các bà nội trợ trổ tài. Hãy cùng xem video hướng dẫn [Cách làm tôm nướng muối ớt](https://www.youtube.com/watch?v=SL75PxAJZcM) ngon ngay tại nhà sau nhé!!!
+https://www.youtube.com/watch?v=SL75PxAJZcM
