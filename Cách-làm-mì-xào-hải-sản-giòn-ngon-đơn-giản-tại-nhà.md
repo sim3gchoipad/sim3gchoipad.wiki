@@ -1,0 +1,2 @@
+Cách làm mì xào hải sản giòn ngon đơn giản tại nhà là món ăn giàu dưỡng chất lại thơm ngon, hấp dẫn vô cùng cho cả nhà bạn vào những dịp cuối tuần sum họp. Với món mì xào hải sản này chắc chắn sẽ là sự lựa chọn số 1 cho các bà nội trợ đảm đang giành cho gia đình thân yêu của mình. Nào hãy cùng xem video hướng dẫn [Cách làm mì xào](https://www.youtube.com/watch?v=4_5StzkQuM0) hải sản giòn ngon đơn giản tại nhà này nhé!!!
+https://www.youtube.com/watch?v=4_5StzkQuM0
