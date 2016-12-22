@@ -25,28 +25,7 @@ Công ty Sơn Tùng Lâm đơn vị đầu tiên ở Việt Nam sản xuất và
 
 Nếu đã không biết thì không nói làm gì nhưng đã lường trước được những vấn đề có thể gặp phải trong quá trình sử dụng và kinh doanh sau này nên có những sự lựa chọn sáng suốt cho dự án của mình. Chúc các bạn tìm được cho mình sự lựa chọn đúng đắn để tránh trường hợp mất tiền rồi mua thêm bực bội vào người.
 
-Một số hình ảnh các tiệm rửa xe mô tô mà công ty mới thi công lắp đặt.
 
-Trung tâm rửa xe ô tô xe máy 192 
-Quy mô: 6 ben nâng rửa xe máy + 2 cầu nâng rửa xe hơi
-Diện tích: 200 m2
-Hoàn thành: 2014
-Địa điểm: 70 Cù Lao - Bình Thạnh - HCM.
-Trung tâm rửa xe Vũ An
-Quy mô: 4 trụ nâng rửa xe máy & 3 cầu nâng rửa ô tô
-Diện tích: 300 m2
-Hoàn thành: 2015
-Địa điểm: 291 Hồng Lạc - Tân Bình - HCM.
-Trung tâm rửa xe Nhật Long
-Quy mô: 4 Ben nâng xe máy và 1 cầu nâng rửa ô tô
-Diện tích: 80 m2
-Hoàn thành: 2016
-Địa điểm:82 Hoàng Văn Thụ - Tp.Quy Nhơn - Bình Định.
-Trung tâm rửa xe Nghĩa Phú
-Quy mô: 6 cầu + 2 bệ nâng bê tông rửa ô tô
-Diện tích: 300 m2
-Hoàn thành: 2015
-Địa điểm: 139 Nguyễn Ảnh Thủ - Hóc Môn - HCM.
 Thông Tin Liên Hệ và Tư Vấn Khách Hàng :
 
 Miền Nam : 0915 877 096 -- 08 88488 777 -- 08 6680 4266 -- 0987 694 999
