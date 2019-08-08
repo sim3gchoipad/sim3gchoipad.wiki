@@ -1,5 +1,5 @@
 
-Nếu bạn đang kinh doanh online hay bạn đang quảng bá sản phẩm dịch vụ của bạn thông qua Website, Nếu bạn nghĩ rằng triển khai [thiết kế website bán hàng](http://adwordsvietnam.com/thiet-ke-web.html) dễ dàng thì bạn có thể đã sai rồi đó. Quy trình thiết kế website chuẩn seo thực sự đòi hỏi cần sự phối màu hoàn hảo, sử dụng các hình ảnh và Flash cũng như cấu trúc bố trí cho các trang website.
+Nếu bạn đang kinh doanh online hay bạn đang quảng bá sản phẩm dịch vụ của bạn thông qua Website, Nếu bạn nghĩ rằng triển khai [thiết kế website bán hàng](https://lptech.asia/dich-vu/thiet-ke-website-lp-tech) dễ dàng thì bạn có thể đã sai rồi đó. Quy trình thiết kế website chuẩn seo thực sự đòi hỏi cần sự phối màu hoàn hảo, sử dụng các hình ảnh và Flash cũng như cấu trúc bố trí cho các trang website.
 
 1. Sitemap và thẻ tiêu đề hợp lý
 
